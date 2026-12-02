@@ -15,7 +15,7 @@ const SocialSectionContent = (
     </div>
     <div className={styles.socialLink}>
       <div className={styles.linkedIn}>
-        <ExternalLink href='https://www.linkedin.com/in/fabian-siffert-5b2481289/'>LinkedIn</ExternalLink>
+        <ExternalLink href='https://www.linkedin.com/in/fabiansiffert/'>LinkedIn</ExternalLink>
       </div>
     </div>
     <div className={styles.socialLink}>
