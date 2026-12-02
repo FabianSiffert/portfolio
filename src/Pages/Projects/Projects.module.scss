@@ -1,23 +1,29 @@
 @use '../../ui/cozy.module';
 
 .projects {
+  padding-bottom: 6rem;
+
   @media (max-width: cozy.$smallScreen) {
     display: grid;
     justify-content: center;
     gap: 3rem;
   }
   @media (min-width: cozy.$smallScreen) {
-    columns: 2;
-    column-gap: 3rem;
-
-    > section {
-      break-inside: avoid;
-      margin-bottom: 3rem;
-    }
+    display: flex;
+    align-items: flex-start;
+    gap: 3rem;
   }
 }
 
-.spacer {
-  height: 3rem;
-  column-span: all;
+.column {
+  @media (max-width: cozy.$smallScreen) {
+    display: contents;
+  }
+  @media (min-width: cozy.$smallScreen) {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+  }
 }

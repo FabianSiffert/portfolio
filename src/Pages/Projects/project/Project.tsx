@@ -13,6 +13,11 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ project }) => {
   return (
     <Section title={project.title}>
       <div className={styles.project} style={tintStyle}>
+        <ul className={styles.technologies}>
+          {project.technologies.map((technology) => (
+            <li key={technology}>{technology}</li>
+          ))}
+        </ul>
         <div className={styles.description}>
           {project.description.map((paragraph, idx) => (
             <p key={idx}>{paragraph}</p>
