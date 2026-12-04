@@ -22,3 +22,9 @@ npm run build
 
 A Husky `pre-commit` hook runs `lint-staged` (ESLint + Prettier on staged files).
 The hook is installed by the `prepare` script on `npm install`.
+
+## License
+
+Copyright 2026 Fabian Siffert
+
+Licensed under the Apache License 2.0. See [LICENSE](LICENSE).
