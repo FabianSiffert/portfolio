@@ -20,9 +20,9 @@ export const projectCatalogue: Project[] = [
     technologies: ['React', 'TypeScript', 'SCSS', 'Vite', 'Firebase'],
     title: 'inv',
     description: [
-      'A Pokémon TCG card browser that started as a portfolio redesign and grew into a tool for selling my childhood collection at fair prices. Pick an era and a set, or browse by Pokémon or by illustrator, and every card shows its current Cardmarket and TCGplayer prices.',
+      'A Pokémon TCG card browser that started as a portfolio redesign and grew into a tool for selling my childhood collection at fair prices. Pick an era and a set, or browse by Pokémon or by illustrator, and every card shows its current Cardmarket and TCGplayer prices, in English or with German card names.',
       'Prices come from a daily snapshot of the whole TCGdex catalogue, cached in IndexedDB so a revisit is instant. Search finds any card across every set, down to holo patterns like cosmos or cracked ice. Every set and card has its own URL, and the zoomed card tilts toward the mouse with a glare highlight.',
-      'Starred cards form a favorites list with a running total value. It works offline and syncs across devices through Firebase once you sign in with Google.'
+      'Starred cards form a favorites list with priorities and a running total value. It works offline, syncs across devices through Firebase once you sign in with Google, and can be shared as a live read-only link. Shopping lists split one Cardmarket order between friends to save on shipping, tracking who wants which card and how many copies have arrived, and can be shared live the same way.'
     ],
     links: [
       { title: 'Link', url: 'https://inv.siffert.io' },
